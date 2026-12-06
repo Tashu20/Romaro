@@ -1,0 +1,27 @@
+{
+  "name": "roamora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Travel booking and itinerary management system (Capstone Project 7)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix client && npm run build --prefix client",
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "seed": "node server/seed.js",
+    "test": "node server/test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb-memory-server": "^11.4.0",
+    "mongoose": "^9.13.2"
+  }
+}
